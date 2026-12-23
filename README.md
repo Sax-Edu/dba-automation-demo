@@ -15,10 +15,18 @@ Kör kommandon från projektets rotkatalog om inget annat anges.
 
 Publicera aldrig autentiseringsuppgifter, känslig information eller verkliga personuppgifter.
 
-## Log analysis
+## L1 - Log analysis
 
 Run from the project root:
 
 	bash scripts/analyze-demo.sh
 
 The report is saved in reports/demo-errors.txt
+
+## L2 – Backup and configuration
+Run from the project root:
+
+    bash scripts/backup-demo.sh
+    bash scripts/configure-demo.sh
+
+Generated backups are stored in backups/.
